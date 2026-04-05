@@ -1,1 +1,2 @@
 "Esta es mi primera linea de notas" 
+"Esta es una idea loca en mi nueva rama" 
