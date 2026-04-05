@@ -1,3 +1,4 @@
 "Esta es mi primera linea de notas" 
 
-segunda version
+"Esta es una idea loca en mi nueva rama" 
+
